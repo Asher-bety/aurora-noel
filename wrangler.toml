@@ -1,3 +1,7 @@
-name = "my-aurora-noel"
+name = "aurora-noel"
 compatibility_date = "2026-11-01"
 pages_build_output_dir = "dist"
+
+[[kv_namespaces]]
+binding = "GIFTS_KV"
+id = "75a3b80dc6f1418ca35aa94f3f575d76"
